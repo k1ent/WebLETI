@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module rename-to='studentmodule'>
+    <inherits name='com.google.gwt.user.User'/>
+    <inherits name='com.google.gwt.user.theme.clean.Clean'/>
+    
+    <entry-point class='org.edu.lab8.client.StudentModule'/>
+    
+    <source path='client'/>
+    <source path='shared'/>
+    
+<!--    <servlet path="/studentService" class="org.edu.lab8.server.StudentServiceImpl"/>-->
+</module>

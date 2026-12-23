@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"org.edu.lab8.shared","l":"StudentCourse"},{"p":"org.edu.lab8.client","l":"StudentModule"},{"p":"org.edu.lab8.client","l":"StudentService"},{"p":"org.edu.lab8.client","l":"StudentServiceAsync"},{"p":"org.edu.lab8.server","l":"StudentServiceImpl"}];updateSearchResults();
